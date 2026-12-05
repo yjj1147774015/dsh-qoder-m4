@@ -1,0 +1,4 @@
+# Mounts dsh-qoder-m4 under provider-qoder so settings namespace and UI routes remain compatible.
+- insert:
+    - id: provider-qoder
+      name: 'dsh-qoder-m4'

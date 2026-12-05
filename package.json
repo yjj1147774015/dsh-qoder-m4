@@ -1,0 +1,89 @@
+{
+  "name": "dsh-qoder-m4",
+  "description": "Interactive Qoder subscription & MiniMax-M4 plugin for DeepSeek Harness (composer M4 quick hub, direct dt- & PAT & Browser OAuth, live credits, /m4 commands)",
+  "version": "1.0.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "codex6666",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yjj1147774015/dsh-qoder-m4.git"
+  },
+  "homepage": "https://github.com/yjj1147774015/dsh-qoder-m4#readme",
+  "bugs": {
+    "url": "https://github.com/yjj1147774015/dsh-qoder-m4/issues"
+  },
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "qoder",
+    "minimax",
+    "m4"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-rc.2",
+    "node": ">=22.0.0"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./invariant": "./lib/invariant.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "assets/icon.png",
+    "assets/icon-180.png",
+    "index.js",
+    "client.js",
+    "lib/**/*.js",
+    "lib/**/*.d.ts",
+    "cordis.patch.yml",
+    "config.example.yml",
+    "README.md",
+    "README_CN.md",
+    "LICENSE",
+    "package.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-model-selection"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.4",
+    "@deepseek-ai/dsh-api-remotes": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-attachment": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-client-connection": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-client-locale": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-settings": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-credentials": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-invariants": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-llm": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-settings": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-tools": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-web": ">=0.2.0-rc.2",
+    "@deepseek-ai/schemastery": ">=3.18.4",
+    "react": "^18.2.0"
+  }
+}

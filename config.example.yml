@@ -1,0 +1,30 @@
+# Example configuration snippets for ~/.dsh/profiles/desktop/cordis.patch.yml
+# (or ~/.dsh-uncensored/profiles/desktop/cordis.patch.yml).
+#
+# Do NOT hardcode a stripped modelsByRegion list here — let dsh-qoder-m4 sync the
+# full live catalog (reasoningEfforts + 200K/400K/1M contextOptions) automatically.
+
+# 1) Global Qoder account (recommended defaults, legacy COSY transport)
+- id: provider-qoder
+  config:
+    region: global
+    modelTransport: legacy
+    showModelRates: true
+    showContextSelect: true
+  disabled: false
+
+# 2) China Qoder account alternative (replace region: global above if using qoder.cn)
+# - id: provider-qoder
+#   config:
+#     region: china
+#     modelTransport: legacy
+#     showModelRates: true
+#     showContextSelect: true
+#   disabled: false
+
+# 3) Optional: start every new DSH session directly on MiniMax-M4 (xhigh reasoning)
+# - id: agent-default-model
+#   config:
+#     provider: dsh-provider-qoder
+#     model: mmodel_latest
+#     reasoningEffort: xhigh
