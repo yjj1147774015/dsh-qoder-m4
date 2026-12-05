@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Qoder & MiniMax-M4 Index",
+    "zh": "Qoder 与 MiniMax-M4 插件索引"
+  },
+  "description": {
+    "en": "Official plugin index for dsh-qoder-m4 (Qoder subscription & MiniMax-M4 composer hub).",
+    "zh": "dsh-qoder-m4 官方插件索引（Qoder 订阅与 MiniMax-M4 输入框快捷控制面板）。"
+  },
+  "metadata": {
+    "categories": {
+      "model": {
+        "title": {
+          "en": "Models & Providers",
+          "zh": "模型与供应商"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-qoder-m4",
+      "title": {
+        "en": "Qoder & MiniMax-M4",
+        "zh": "Qoder & MiniMax-M4 快捷插件"
+      },
+      "description": {
+        "en": "Interactive Qoder subscription & MiniMax-M4 plugin for DeepSeek Harness with composer quick hub, direct dt-/PAT/OAuth auth, live credits, and /m4 commands.",
+        "zh": "DeepSeek Harness 的 Qoder 订阅与 MiniMax-M4 交互式插件，内置输入框快捷面板、直连 dt-/PAT/OAuth 鉴权、实时额度与 /m4 命令。"
+      },
+      "icon": "https://raw.githubusercontent.com/yjj1147774015/dsh-qoder-m4/main/assets/icon-180.png",
+      "author": "codex6666",
+      "homepage": "https://github.com/yjj1147774015/dsh-qoder-m4#readme",
+      "repository": {
+        "url": "https://github.com/yjj1147774015/dsh-qoder-m4"
+      },
+      "metadata": {
+        "category": "model",
+        "keywords": [
+          "qoder",
+          "minimax",
+          "m4",
+          "mmodel_latest",
+          "provider"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796494361,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yjj1147774015/dsh-qoder-m4",
+            "commit": "10c635f61b2c9149ee0c4f71e3ef81f9323f4171"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
